@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Book Pine & Peak, a private modern cabin in the Colorado mountains."
+    />
+    <title>Pine & Peak | Colorado Cabin Stay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Pine and Peak home">
+        <span class="brand-mark" aria-hidden="true">⌃</span>
+        <span>Pine & Peak</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#stay">The stay</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#details">Details</a>
+      </nav>
+      <a class="header-cta" href="#book">Check dates</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img
+          src="assets/real-cabin-exterior.jpg"
+          alt="The real Pine and Peak log cabin on a green Colorado hillside"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow light">Estes Park, Colorado</p>
+          <h1>Quiet lives<br /><em>up here.</em></h1>
+          <p class="hero-intro">
+            A private mountain cabin for slow mornings, open skies, and the
+            people you came to see.
+          </p>
+          <a class="button button-light" href="#book">
+            Find your dates <span>↗</span>
+          </a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>6</strong><span>guests</span></div>
+          <div><strong>3</strong><span>bedrooms</span></div>
+          <div><strong>2.5</strong><span>bathrooms</span></div>
+        </div>
+      </section>
+
+      <section class="intro section" id="stay">
+        <div>
+          <p class="eyebrow">Your own corner of the Rockies</p>
+          <h2>Come for the view.<br /><em>Stay for the stillness.</em></h2>
+        </div>
+        <div class="intro-body">
+          <p>
+            Tucked beneath the Continental Divide, Pine & Peak brings together
+            wild Colorado and the comforts that make it easy to settle in.
+          </p>
+          <div class="amenity-row">
+            <span>Mountain views</span>
+            <span>Private hot tub</span>
+            <span>Wood fireplace</span>
+            <span>Trail access</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Take a look around</p>
+            <h2>Room to <em>exhale.</em></h2>
+          </div>
+          <button class="text-button" id="viewGallery" type="button">
+            View all photos <span>↗</span>
+          </button>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-card gallery-wide" data-image="0" type="button">
+            <img
+              src="assets/real-great-room.jpg"
+              alt="The cabin's two-story log great room with leather seating"
+            />
+            <span>Living spaces</span>
+          </button>
+          <button class="gallery-card" data-image="1" type="button">
+            <img
+              src="assets/real-primary-bedroom.jpg"
+              alt="The cabin's spacious primary bedroom with vaulted log ceiling"
+            />
+            <span>Sleep well</span>
+          </button>
+          <button class="gallery-card" data-image="2" type="button">
+            <img
+              src="assets/real-hot-tub.jpg"
+              alt="Private hot tub on the covered lower deck"
+            />
+            <span>Hot tub</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="details section" id="details">
+        <div class="details-copy">
+          <p class="eyebrow">Everything you need</p>
+          <h2>Built for good<br /><em>days together.</em></h2>
+          <p>
+            Cook a long dinner, light the fire, or watch the weather roll over
+            the peaks. The cabin is thoughtfully stocked and entirely yours.
+          </p>
+          <ul class="feature-list">
+            <li><span>01</span> Fully equipped chef's kitchen</li>
+            <li><span>02</span> High-speed Wi-Fi & workspace</li>
+            <li><span>03</span> Hot tub under the stars</li>
+            <li><span>04</span> EV charger & covered parking</li>
+          </ul>
+        </div>
+        <div class="quote-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>
+            “The kind of place that makes you put your phone down. Every detail
+            felt considered, and that view is even better in person.”
+          </blockquote>
+          <p>— Mara, stayed in October</p>
+        </div>
+      </section>
+
+      <section class="booking-section" id="book">
+        <div class="booking-intro">
+          <p class="eyebrow light">Plan your escape</p>
+          <h2>Choose your<br /><em>mountain days.</em></h2>
+          <p>
+            Two-night minimum. Free cancellation up to 14 days before arrival.
+            Questions? Call us at (970) 555-0148.
+          </p>
+        </div>
+
+        <form class="booking-card" id="bookingForm">
+          <div class="booking-top">
+            <div>
+              <span>From</span>
+              <strong>$425</strong> / night
+            </div>
+            <span class="rating">★ 4.98 <small>· 86 stays</small></span>
+          </div>
+
+          <div class="date-grid">
+            <button class="date-trigger" id="checkinButton" type="button">
+              <span>Check in</span>
+              <strong id="checkinDisplay">Choose date</strong>
+            </button>
+            <button class="date-trigger" id="checkoutButton" type="button">
+              <span>Check out</span>
+              <strong id="checkoutDisplay">Choose date</strong>
+            </button>
+            <input id="checkin" name="checkin" type="hidden" required />
+            <input id="checkout" name="checkout" type="hidden" required />
+          </div>
+
+          <label class="guest-field">
+            Guests
+            <select id="guests" name="guests">
+              <option value="1">1 guest</option>
+              <option value="2" selected>2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+              <option value="5">5 guests</option>
+              <option value="6">6 guests</option>
+            </select>
+          </label>
+
+          <p class="form-message" id="formMessage" aria-live="polite"></p>
+
+          <div class="price-breakdown" id="priceBreakdown">
+            <div><span>$425 × <span id="nightCount">0</span> nights</span><span id="stayTotal">$0</span></div>
+            <div><span>Cleaning fee</span><span>$145</span></div>
+            <div><span>Taxes</span><span id="taxTotal">$0</span></div>
+            <div class="total"><strong>Total</strong><strong id="grandTotal">$145</strong></div>
+          </div>
+
+          <button class="button button-dark button-full" type="submit">
+            Continue to payment <span>→</span>
+          </button>
+          <p class="fine-print">You won't be charged yet</p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark">⌃</span>
+        <span>Pine & Peak</span>
+      </a>
+      <p>Made for getting away. Estes Park, Colorado.</p>
+      <div>
+        <a href="#">House rules</a>
+        <a href="#">Cancellation</a>
+        <a href="#">Contact</a>
+      </div>
+    </footer>
+
+    <dialog class="modal gallery-modal" id="galleryModal">
+      <button class="modal-close" type="button" aria-label="Close gallery">×</button>
+      <button class="gallery-arrow previous" type="button" aria-label="Previous photo">←</button>
+      <img id="modalImage" src="" alt="" />
+      <button class="gallery-arrow next" type="button" aria-label="Next photo">→</button>
+      <p id="modalCaption"></p>
+    </dialog>
+
+    <dialog class="modal calendar-modal" id="calendarModal">
+      <button class="modal-close" type="button" aria-label="Close calendar">×</button>
+      <div class="calendar-heading">
+        <div>
+          <p class="eyebrow">Choose your stay</p>
+          <h3 id="calendarTitle">Select check-in</h3>
+        </div>
+        <div class="calendar-nav">
+          <button id="previousMonth" type="button" aria-label="Previous month">←</button>
+          <button id="nextMonth" type="button" aria-label="Next month">→</button>
+        </div>
+      </div>
+      <div class="calendar-months" id="calendarMonths"></div>
+      <div class="calendar-tools">
+        <div class="calendar-legend" aria-label="Calendar legend">
+          <span><i class="legend-available"></i>Available</span>
+          <span><i class="legend-selected"></i>Selected</span>
+          <span><i class="legend-booked"></i>Booked</span>
+        </div>
+        <div class="quick-stays" id="quickStays" aria-label="Quick stay lengths">
+          <span>Quick stay</span>
+          <button type="button" data-nights="2">2 nights</button>
+          <button type="button" data-nights="3">3 nights</button>
+          <button type="button" data-nights="5">5 nights</button>
+          <button type="button" data-nights="7">1 week</button>
+        </div>
+      </div>
+      <div class="calendar-footer">
+        <div class="calendar-summary">
+          <strong id="calendarSelection">Choose your arrival date</strong>
+          <span id="calendarPrice">Two-night minimum</span>
+        </div>
+        <div class="calendar-actions">
+          <button class="text-button" id="clearDates" type="button">Clear dates</button>
+          <button class="button button-dark" id="applyDates" type="button">Apply dates</button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="modal checkout-modal" id="checkoutModal">
+      <button class="modal-close" type="button" aria-label="Close checkout">×</button>
+      <div class="checkout-heading">
+        <p class="eyebrow">Secure checkout</p>
+        <h3>Confirm your stay.</h3>
+        <p id="checkoutSummary"></p>
+      </div>
+      <form id="paymentForm">
+        <label>Email for confirmation
+          <input id="checkoutEmail" type="email" autocomplete="email" placeholder="you@example.com" required />
+        </label>
+        <div class="stripe-methods" aria-label="Accepted payment methods">
+          <div><span class="method-icon">••••</span><strong>Credit or debit card</strong></div>
+          <div><span class="method-icon">BANK</span><strong>US bank account / ACH</strong></div>
+        </div>
+        <p class="secure-note stripe-note">
+          Payment is completed securely on Stripe. Pine & Peak never receives
+          or stores your card or bank account numbers.
+        </p>
+        <p class="checkout-error" id="checkoutError" aria-live="polite"></p>
+        <button class="button button-dark button-full" id="stripeCheckoutButton" type="submit">
+          Continue to secure payment <span id="paymentTotal"></span>
+        </button>
+        <p class="secure-note">Card payments confirm immediately. ACH payments may take several business days to settle.</p>
+      </form>
+      <div class="success-state" id="successState" hidden>
+        <span class="success-mark">✓</span>
+        <h3 id="successTitle">Your dates are held.</h3>
+        <p id="successMessage">We are confirming your payment with Stripe.</p>
+        <button class="button button-dark" id="doneButton" type="button">Done</button>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
